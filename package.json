@@ -1,0 +1,12 @@
+{
+    "name": "typescript-project",
+    "version": "1.0.0",
+    "scripts": {
+        "transpile": "npx tsc index.ts && node index.js",
+        "start": "npx ts-node index.ts"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "ts-node": "^10.0.0"
+    }
+}
